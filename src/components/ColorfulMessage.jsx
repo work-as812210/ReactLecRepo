@@ -1,9 +1,10 @@
-export const ColorfulMessage = () => {
+export const ColorfulMessage = ({ color, children }) => {
     const contentStyleA = {
-        color: "blue",
+        color,
         fontSize: "18px"
     };
+
     return (
-        <p style={contentStyleA}>お元気ですか？</p>
+        <p style={contentStyleA}>{ children }</p>
     )
 }

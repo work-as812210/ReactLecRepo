@@ -1,3 +1,5 @@
+import { ColorfulMessage } from "./components/ColorfulMessage.jsx";
+
 export const App = () => {
   const onClickButton = () => alert();
 
@@ -8,7 +10,8 @@ export const App = () => {
   return (
     <>
       <h1 style={{ color: "red" }}>こんにちは！</h1>
-      <p style={contentStyleB}>元気です</p>
+      <ColorfulMessage color="blue">お元気ですか？</ColorfulMessage>
+      <ColorfulMessage color="green">元気です！</ColorfulMessage>
       <button onClick={onClickButton}>ボタン</button>
     </>
   );
